@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: free-game-notifier
+
+telegram:
+  bot:
+    token: 'token'
+  chat:
+    id: 'chat_id'
+
+logging:
+  level:
+    root: INFO
